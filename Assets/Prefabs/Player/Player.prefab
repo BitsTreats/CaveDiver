@@ -459,7 +459,10 @@ MonoBehaviour:
   thrusterRb: {fileID: 5221270512663368384}
   playerActions: {fileID: -944628639613478452, guid: 0833e6f89ad5eab448494eaf20c53aeb, type: 3}
   boostForce: 500
-  overheatMult: 20
+  maxBoostSpeed: 50
+  burstVelocityLossAmount: 1
+  burstOverheatAmount: 10
+  overheatMult: 10
   coolingMult: 10
   overheatCooldown: {fileID: 564992570394322928}
   overheatCooldownTime: 0.5

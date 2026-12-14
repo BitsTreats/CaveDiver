@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - VictoryTime
+  - PlanetButton
+  - Planet
+  - CamFollowPos
   layers:
   - Default
   - TransparentFX

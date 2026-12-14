@@ -9,15 +9,16 @@ public class PlayerBoost : MonoBehaviour
     [SerializeField] private Rigidbody2D thrusterRb;
     [SerializeField] InputActionAsset playerActions;
     [SerializeField] private float boostForce;
+    [SerializeField] private float maxBoostSpeed = 50;
     [SerializeField] public int overheatMult;
     [SerializeField] private int coolingMult;
     [SerializeField] private GameObject overheatCooldown;
     [SerializeField] private float overheatCooldownTime;
 
     public bool allowedToRotate = true;
-    private bool canCoolDown = false;
     private float maxOverheat = 100;
     public float currentOverheat;
+    private Vector3 mousePosition;
 
     private HealthComponent healthComponent;
 
@@ -39,7 +40,7 @@ public class PlayerBoost : MonoBehaviour
     {
         if (allowedToRotate)
         {
-            Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+            mousePosition = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
 
             Vector2 lookDirection = mousePosition - thrusterRb.transform.position;
 
@@ -53,9 +54,32 @@ public class PlayerBoost : MonoBehaviour
         }
     }
 
-    private void CoolDown()
+    private void HandleBoost()
     {
-        canCoolDown = true;
+        if (playerFlyingActions.FindAction("Boost").IsPressed() && currentOverheat <= maxOverheat)
+        {
+            playerRb.AddForce(thrusterRb.transform.up * boostForce * Time.deltaTime);
+
+            currentOverheat += Time.deltaTime * overheatMult;
+            
+            //overheatCooldown.GetComponent<Timer>().StartTimer();
+        }
+    }
+
+    void BoostSpeedLimiter()
+    {
+        if (playerRb.linearVelocity.magnitude > maxBoostSpeed)
+        {
+            playerRb.linearVelocity = Vector2.ClampMagnitude(playerRb.linearVelocity, maxBoostSpeed);
+        }
+    }
+
+    private void HandleCoolDown()
+    {
+        if (overheatCooldown.GetComponent<Timer>().isFinished && currentOverheat >= 0)
+        {
+            currentOverheat -= Time.deltaTime * coolingMult;
+        }
     }
 
     void Start()
@@ -72,18 +96,12 @@ public class PlayerBoost : MonoBehaviour
             playerFlyingActions.Enable();
 
             MouseRotate();
+            
+            BoostSpeedLimiter();
 
-            if (playerFlyingActions.FindAction("Boost").IsPressed() && currentOverheat <= maxOverheat)
-            {
-                playerRb.AddForce(thrusterRb.transform.up * boostForce * Time.deltaTime);
+            HandleBoost();
 
-                currentOverheat += Time.deltaTime * overheatMult;
-                overheatCooldown.GetComponent<Timer>().StartTimer();
-            }
-            else if (overheatCooldown.GetComponent<Timer>().isFinished && currentOverheat >= 0)
-            {
-                currentOverheat -= Time.deltaTime * coolingMult;
-            }
+            HandleCoolDown();
         }
         else
         {
