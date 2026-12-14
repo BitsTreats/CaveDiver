@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MainCanvas" enabled="true" picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:Label text="Overheat: " name="OverheatText" style="width: 50%; position: absolute; opacity: 1; font-size: 22px; -unity-font-style: bold; -unity-text-align: upper-left; white-space: nowrap; color: rgb(78, 182, 177);"/>
+        <ui:Label text="Timer: " name="TimerText" style="right: 0; width: 50%; align-self: flex-end; justify-content: flex-start; align-items: stretch; -unity-text-align: upper-right; visibility: visible; display: flex; align-content: flex-start; padding-top: 4px; position: absolute; top: auto; left: auto; font-size: 22px; -unity-font-style: bold; text-shadow: 0 0 0 rgba(0, 0, 0, 0); white-space: pre; color: rgb(78, 182, 177);"/>
+    </ui:VisualElement>
+</ui:UXML>

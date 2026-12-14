@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="HealthBarBackground" style="flex-grow: 1; position: absolute; width: 200px; height: 10px; background-image: url(&quot;project://database/Assets/UiFiles/HealthBarBackground.png?fileID=2800000&amp;guid=f35ac7f30b888964ba6196332a60d548&amp;type=3#HealthBarBackground&quot;); background-color: rgb(255, 255, 255); -unity-background-image-tint-color: rgb(51, 72, 76); align-content: auto; top: auto; left: auto; align-self: center; justify-content: center; bottom: 5px; right: auto; aspect-ratio: 1.777778;">
+        <ui:VisualElement name="HealthBarMask" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; background-image: url(&quot;project://database/Assets/UiFiles/HealthBarBackground.png?fileID=2800000&amp;guid=f35ac7f30b888964ba6196332a60d548&amp;type=3#HealthBarBackground&quot;); -unity-background-image-tint-color: rgb(51, 72, 76); overflow: hidden;">
+            <ui:VisualElement name="HealthBarFill" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; background-image: url(&quot;project://database/Assets/UiFiles/HealthBarBackground.png?fileID=2800000&amp;guid=f35ac7f30b888964ba6196332a60d548&amp;type=3#HealthBarBackground&quot;); -unity-background-image-tint-color: rgb(67, 194, 209); right: 0; bottom: 0; left: 0; top: 0;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
