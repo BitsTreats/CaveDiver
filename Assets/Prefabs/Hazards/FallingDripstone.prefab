@@ -180,8 +180,8 @@ Transform:
   m_GameObject: {fileID: 5492015410085504448}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -60.55, y: 28.62, z: 0}
-  m_LocalScale: {x: 1.56, y: 6.6664624, z: 1}
+  m_LocalPosition: {x: -60.55, y: 20.339, z: 0}
+  m_LocalScale: {x: 0.7129687, y: 3.3540637, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4828492924758744561}
@@ -293,8 +293,8 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: 0, y: -0.58}
-      - {x: -0.23905945, y: -0.194614}
-      - {x: 0.2212944, y: -0.19461398}
+      - {x: -0.37185207, y: 0.040613264}
+      - {x: 0.3835947, y: 0.040612713}
   m_UseDelaunayMesh: 1
 --- !u!50 &4248939221037624137
 Rigidbody2D:
