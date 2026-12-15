@@ -19,11 +19,13 @@ public class GeyserHazard : MonoBehaviour
         if (water.transform.position == waterPositions[0].transform.position && isMaxHeight)
         {
             isMaxHeight = false;
+            geyserStateChangeTimer.durationInSeconds = Random.Range(1.5f, 5);
             geyserStateChangeTimer.StartTimer();
         }
         else if(water.transform.position == waterPositions[1].transform.position && !isMaxHeight)
         {
             isMaxHeight = true;
+            geyserStateChangeTimer.durationInSeconds = Random.Range(1.5f, 5);
             geyserStateChangeTimer.StartTimer();
         }
 
@@ -39,8 +41,8 @@ public class GeyserHazard : MonoBehaviour
 
     private void Start()
     {
-        geyserStateChangeTimer.StartTimer();
         water.transform.position = waterPositions[0].transform.position;
+        geyserStateChangeTimer.StartTimer();
     }
 
     private void Update()

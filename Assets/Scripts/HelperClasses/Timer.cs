@@ -8,7 +8,7 @@ public class Timer : MonoBehaviour
     public bool isStopped { get; private set; }
     public bool isFinished { get; private set; }
 
-    [SerializeField] private float durationInSeconds;
+    [SerializeField] public float durationInSeconds;
     [SerializeField] private TIMER_TYPE timerType;
     [SerializeField] private TimerTrigger trigger;
 

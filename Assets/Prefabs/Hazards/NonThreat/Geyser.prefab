@@ -152,7 +152,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PushOrPullArea
   type: 2
-  areaStrength: 1500
+  areaStrength: 150
+  shouldSlow: 1
+  areaSlowStrength: 0.2
 --- !u!1 &819310048035229154
 GameObject:
   m_ObjectHideFlags: 0
@@ -198,7 +200,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
   durationInSeconds: 5
-  isRepeating: 0
+  timerType: 0
+  trigger: {fileID: 0}
 --- !u!1 &3021398305825286643
 GameObject:
   m_ObjectHideFlags: 0
@@ -244,7 +247,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
   durationInSeconds: 5
-  isRepeating: 0
+  timerType: 0
+  trigger: {fileID: 0}
 --- !u!1 &3838736517477716142
 GameObject:
   m_ObjectHideFlags: 0

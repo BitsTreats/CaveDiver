@@ -62,7 +62,7 @@ public class PlayerBoost : MonoBehaviour
 
             currentOverheat += Time.deltaTime * overheatMult;
             
-            //overheatCooldown.GetComponent<Timer>().StartTimer();
+            overheatCooldown.GetComponent<Timer>().StartTimer();
         }
     }
 
