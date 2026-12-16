@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class RubbleHazard : MonoBehaviour
@@ -9,6 +10,32 @@ public class RubbleHazard : MonoBehaviour
 
     private Vector2 spawnLoc;
 
+    private Queue<GameObject> rubblePool = new Queue<GameObject>();
+
+    private void CreatePooledRubble()
+    {
+        for (int i = 1; i <= rubbleAmount; i++)
+        {
+            var newRubble = Instantiate(rubble, spawnLoc, Quaternion.identity);
+            newRubble.SetActive(false);
+            rubblePool.Enqueue(newRubble);
+        }
+    }
+
+    private GameObject GetRubble()
+    {
+        if (rubblePool.Count > 0)
+        {
+            var rubble = rubblePool.Dequeue();
+            rubble.SetActive(true);
+            return rubble;
+        }
+        else
+        {
+            return Instantiate(rubble);
+        }
+    }
+
     private void Awake()
     {
         trigger.OnHazardTriggered += SpawnRubble;
@@ -17,6 +44,8 @@ public class RubbleHazard : MonoBehaviour
     private void Start()
     {
         spawnLoc = rubbleSpawnLocation.transform.position;
+
+        CreatePooledRubble();
     }
 
     private void SpawnRubble()
@@ -24,7 +53,8 @@ public class RubbleHazard : MonoBehaviour
         for (int i = 0; i < rubbleAmount; i++)
         {
             Vector2 randomOffset = new Vector2(Random.Range(0, 3), 0);
-            Instantiate(rubble, spawnLoc + randomOffset, Quaternion.identity);
+            var newRubble = GetRubble();
+            newRubble.transform.position = spawnLoc + randomOffset;
         }
     }
 

@@ -4,6 +4,8 @@ public class HealthComponent : MonoBehaviour
 {
 
     [SerializeField] private float maxHealth;
+    [SerializeField] private Timer regenCooldown;
+    [SerializeField] private float regenAmount;
 
     public bool isAlive { get; private set; }
 
@@ -28,6 +30,7 @@ public class HealthComponent : MonoBehaviour
         if (currentHealth > damageAmount)
         {
             currentHealth -= damageAmount;
+            regenCooldown.StartTimer();
         }
         else if (damageAmount > currentHealth)
         {
@@ -46,6 +49,14 @@ public class HealthComponent : MonoBehaviour
         else if(currentHealth + healAmount > maxHealth)
         {
             currentHealth = maxHealth;
+        }
+    }
+
+    private void Update()
+    {
+        if (isAlive && regenCooldown.isFinished && maxHealth >= currentHealth)
+        {
+            currentHealth += regenAmount * Time.deltaTime;
         }
     }
 }

@@ -92,8 +92,11 @@ public class UiHandler : MonoBehaviour
 
     void Update()
     {
-        HandleOnScreenUi();
-        HandlePauseScreen();
+        if (!GameManager.isLevelFinished)
+        {
+            HandleOnScreenUi();
+            HandlePauseScreen();
+        }
     }
 
     private void OnDestroy()

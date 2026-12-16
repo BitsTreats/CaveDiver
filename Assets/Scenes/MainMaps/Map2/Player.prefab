@@ -275,6 +275,7 @@ GameObject:
   - component: {fileID: 7173390788433104946}
   - component: {fileID: 5918216577055121289}
   - component: {fileID: 1256155171034954232}
+  - component: {fileID: 3667315871475005822}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -479,6 +480,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxHealth: 100
+  regenCooldown: {fileID: 3667315871475005822}
+  regenAmount: 5
 --- !u!114 &1256155171034954232
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -495,6 +498,21 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   playerMovement: {fileID: 4186701567841251864}
+--- !u!114 &3667315871475005822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 592146169353381986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa9670116b48ba4fa1464de5d98d302, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Timer
+  durationInSeconds: 2
+  timerType: 0
+  trigger: {fileID: 0}
 --- !u!1 &5248514859216953834
 GameObject:
   m_ObjectHideFlags: 0

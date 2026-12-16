@@ -8,6 +8,7 @@ TagManager:
   - PlanetButton
   - Planet
   - CamFollowPos
+  - SpikeProjectile
   layers:
   - Default
   - TransparentFX

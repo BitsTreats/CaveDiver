@@ -142,7 +142,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PushOrPullArea
   type: 1
-  areaStrength: 15
+  areaStrength: 10
   shouldSlow: 0
   areaSlowStrength: 0
 --- !u!1 &4319876286235895663

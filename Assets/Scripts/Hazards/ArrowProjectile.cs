@@ -7,7 +7,6 @@ public class ArrowProjectile : MonoBehaviour
     private void Start()
     {
         arrowRb = GetComponent<Rigidbody2D>();
-        arrowRb.AddForce(new Vector2(-2, 20), ForceMode2D.Impulse);
     }
 
     // Update is called once per frame
