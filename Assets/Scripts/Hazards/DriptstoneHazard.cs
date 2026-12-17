@@ -21,6 +21,16 @@ public class DriptstoneHazard : MonoBehaviour
 
     }
 
+    private void Update()
+    {
+        float fallDirAngle = Vector2.SignedAngle(Vector2.down, dripstone.linearVelocity);
+
+        if (dripstone.linearVelocity.magnitude > 0)
+        {
+            dripstone.transform.eulerAngles = new Vector3(0, 0, fallDirAngle);
+        }
+    }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (canBreak)

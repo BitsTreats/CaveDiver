@@ -9,6 +9,7 @@ TagManager:
   - Planet
   - CamFollowPos
   - SpikeProjectile
+  - WinePiece
   layers:
   - Default
   - TransparentFX

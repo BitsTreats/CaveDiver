@@ -52,10 +52,10 @@ public class SpikyMushroomHazard : MonoBehaviour
         for (int i = 1; i <= spikeAmount; i++)
         {
             GameObject newSpike = GetSpike();
-            newSpike.GetComponent<Rigidbody2D>().AddForce((this.transform.up * spikeSpeed) + (this.transform.right * Random.Range(-spikeSpeed, spikeSpeed)), ForceMode2D.Impulse);
+            newSpike.GetComponent<Rigidbody2D>().AddForce((transform.up * spikeSpeed) + (transform.right * Random.Range(-spikeSpeed, spikeSpeed)), ForceMode2D.Impulse);
         }
 
-        Destroy(this.gameObject);
+        Destroy(gameObject);
     }
 
     private void OnDestroy()

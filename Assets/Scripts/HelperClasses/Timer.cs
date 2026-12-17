@@ -7,6 +7,7 @@ public class Timer : MonoBehaviour
     public float timeLeft { get; private set; }
     public bool isStopped { get; private set; }
     public bool isFinished { get; private set; }
+    public bool isStarted { get; private set; }
 
     [SerializeField] public float durationInSeconds;
     [SerializeField] private TIMER_TYPE timerType;
@@ -48,6 +49,7 @@ public class Timer : MonoBehaviour
         timeLeft = durationInSeconds;
         isStopped = false;
         isFinished = false;
+        isStarted = true;
     }
 
     public void StopTimer()
@@ -64,6 +66,7 @@ public class Timer : MonoBehaviour
         else if (!isStopped && timeLeft <= 0)
         {
             isFinished = true;
+            isStarted = false;
             StopTimer();
         }
     }
@@ -77,6 +80,7 @@ public class Timer : MonoBehaviour
         else if (!isStopped && timeLeft <= 0)
         {
             isFinished = true;
+            isStarted = false;
             StartTimer();
         }
     }

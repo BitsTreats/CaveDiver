@@ -142,9 +142,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PushOrPullArea
   type: 1
-  areaStrength: 10
-  shouldSlow: 0
-  areaSlowStrength: 0
+  areaStrengthAgainstPlayer: 10
+  areaStrengthAgainstEnviroment: 25
 --- !u!1 &4319876286235895663
 GameObject:
   m_ObjectHideFlags: 0
@@ -155,7 +154,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2365989560545305369}
   m_Layer: 0
-  m_Name: PullCristal
+  m_Name: PullCrystal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

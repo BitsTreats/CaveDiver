@@ -152,9 +152,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PushOrPullArea
   type: 2
-  areaStrength: 150
-  shouldSlow: 1
-  areaSlowStrength: 0.2
+  areaStrengthAgainstPlayer: 200
+  areaStrengthAgainstEnviroment: 200
 --- !u!1 &819310048035229154
 GameObject:
   m_ObjectHideFlags: 0

@@ -45,6 +45,7 @@ public class SwarmOfBatsHazard : MonoBehaviour
 
     void Update()
     {
+        Debug.Log(swarmAgent.isOnNavMesh);
         BatPatrol(patrolPositions);
     }
 

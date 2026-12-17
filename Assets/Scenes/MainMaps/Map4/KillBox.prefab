@@ -151,5 +151,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b9d214bb3b906d478b42014bdc5b197, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  movementSpeed: 6
+  movementSpeed: 18
   canMove: 0

@@ -11,20 +11,21 @@ public class PushOrPullArea : MonoBehaviour
     }
 
     [SerializeField] private AREA_TYPE type;
-    [SerializeField] private float areaStrength;
-    [SerializeField] private bool shouldSlow;
-    [SerializeField] private float areaSlowStrength;
+    [SerializeField] private float areaStrengthAgainstPlayer;
+    [SerializeField] private float areaStrengthAgainstEnviroment;
 
     private Vector2 pushDir = Vector2.zero;
 
     private void Push(Collider2D collision, Vector2 pushDir)
     {
-        collision.GetComponent<Rigidbody2D>().AddForce(pushDir * areaStrength * collision.GetComponent<Rigidbody2D>().mass * Time.deltaTime, ForceMode2D.Impulse);
-    }
-
-    private void SlowDown(Collider2D collison)
-    {
-        collison.GetComponent<Rigidbody2D>().AddForce(collison.GetComponent<Rigidbody2D>().linearVelocity * -areaSlowStrength);
+        if (collision.CompareTag("Player"))
+        {
+            collision.GetComponent<Rigidbody2D>().AddForce(pushDir * areaStrengthAgainstPlayer * collision.GetComponent<Rigidbody2D>().mass * Time.deltaTime, ForceMode2D.Impulse);
+        }
+        else
+        {
+            collision.GetComponent<Rigidbody2D>().AddForce(pushDir * areaStrengthAgainstEnviroment * collision.GetComponent<Rigidbody2D>().mass * Time.deltaTime, ForceMode2D.Impulse);
+        }
     }
 
     private void OnTriggerStay2D(Collider2D collision)
@@ -53,10 +54,5 @@ public class PushOrPullArea : MonoBehaviour
         }
 
         Push(collision, pushDir);
-
-        if (shouldSlow)
-        {
-            SlowDown(collision);
-        }
     }
 }

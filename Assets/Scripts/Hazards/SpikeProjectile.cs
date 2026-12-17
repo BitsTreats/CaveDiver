@@ -29,7 +29,7 @@ public class SpikeProjectile : MonoBehaviour
             collision.gameObject.GetComponent<HealthComponent>().TakeDamage(10);
             Destroy(this.gameObject);
         }
-        else if (!collision.gameObject.CompareTag("SpikeProjectile"))
+        else if (!collision.gameObject.CompareTag("SpikeProjectile") && !collision.isTrigger)
         {
             Destroy(this.gameObject);
         }
