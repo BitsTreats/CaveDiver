@@ -13,6 +13,9 @@ public class Timer : MonoBehaviour
     [SerializeField] private TIMER_TYPE timerType;
     [SerializeField] private TimerTrigger trigger;
 
+    public delegate void TimerTimeOut();
+    public event TimerTimeOut OnTimerTimeOut;
+
     private float originalMaxTime;
 
     private GameObject player;
@@ -67,6 +70,7 @@ public class Timer : MonoBehaviour
         {
             isFinished = true;
             isStarted = false;
+            if (OnTimerTimeOut != null) OnTimerTimeOut();
             StopTimer();
         }
     }
@@ -81,6 +85,7 @@ public class Timer : MonoBehaviour
         {
             isFinished = true;
             isStarted = false;
+            if (OnTimerTimeOut != null) OnTimerTimeOut();
             StartTimer();
         }
     }

@@ -285,7 +285,7 @@ GameObject:
   - component: {fileID: 6993054118710312575}
   - component: {fileID: 2111806633267879322}
   m_Layer: 0
-  m_Name: WinePiece (20)
+  m_Name: VinePiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -588,6 +588,7 @@ GameObject:
   - component: {fileID: 2122046633088833218}
   - component: {fileID: 6589039172762088375}
   - component: {fileID: 1161061687714824499}
+  - component: {fileID: 2821821571787979483}
   m_Layer: 0
   m_Name: ManEaterHead
   m_TagString: Untagged
@@ -803,7 +804,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   rigidbodyToMove: {fileID: 1542269195899477526}
-  lookForce: 10
+  moveForce: 10
   deathTimer: {fileID: 1161061687714824499}
 --- !u!114 &1161061687714824499
 MonoBehaviour:
@@ -820,6 +821,20 @@ MonoBehaviour:
   durationInSeconds: 10
   timerType: 0
   trigger: {fileID: 0}
+--- !u!114 &2821821571787979483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2579234963521726018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f78c0228aac92af47a150676233d5232, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ManEaterHazard
+  maneaterFlight: {fileID: 6589039172762088375}
+  deathTimer: {fileID: 1161061687714824499}
 --- !u!1 &3488803926821243920
 GameObject:
   m_ObjectHideFlags: 0
@@ -926,7 +941,7 @@ GameObject:
   - component: {fileID: 8482974608424033415}
   - component: {fileID: 3106303807468042988}
   m_Layer: 0
-  m_Name: WinePiece (21)
+  m_Name: VinePiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1095,7 +1110,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.6}
-  m_ConnectedAnchor: {x: -0.00000019967555, y: -0.5300006}
+  m_ConnectedAnchor: {x: 0, y: -0.5299988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1134,7 +1149,7 @@ GameObject:
   - component: {fileID: 7369628271393813420}
   - component: {fileID: 1805379035538305917}
   m_Layer: 0
-  m_Name: WinePiece (23)
+  m_Name: VinePiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1303,7 +1318,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.6}
-  m_ConnectedAnchor: {x: 0.0000003606081, y: -0.59000003}
+  m_ConnectedAnchor: {x: 0, y: -0.58999825}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1559,7 +1574,7 @@ GameObject:
   - component: {fileID: 2945050049751011515}
   - component: {fileID: 72403680289192411}
   m_Layer: 0
-  m_Name: WinePiece (24)
+  m_Name: VinePiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1730,7 +1745,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.02, y: 0.65}
-  m_ConnectedAnchor: {x: 0.020000007, y: -0.5100001}
+  m_ConnectedAnchor: {x: 0.020000076, y: -0.5100012}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1972,7 +1987,7 @@ GameObject:
   - component: {fileID: 3920946837991343987}
   - component: {fileID: 6818675703539929324}
   m_Layer: 0
-  m_Name: WinePiece (22)
+  m_Name: VinePiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2141,7 +2156,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.6}
-  m_ConnectedAnchor: {x: 0.0000005632639, y: -0.5300006}
+  m_ConnectedAnchor: {x: 0, y: -0.5300007}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class WinePieceBreak : MonoBehaviour
+public class VinePieceBreak : MonoBehaviour
 {
     [SerializeField] private Timer deathTimer;
     [SerializeField] private GameObject headWings;

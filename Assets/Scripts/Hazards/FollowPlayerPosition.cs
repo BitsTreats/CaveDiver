@@ -3,24 +3,27 @@ using UnityEngine;
 public class FollowPlayerPosition : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D rigidbodyToMove;
-    private GameObject player;
-    [SerializeField] private float lookForce;
-    [SerializeField] private Timer deathTimer;
+    [SerializeField] private float moveForce;
 
-    private void Start()
+    private Vector3 playerPosition;
+
+    private void Awake()
     {
-        player = GameObject.FindGameObjectWithTag("Player");
+        HiveMind.PlayerPositionChange += CurrentPlayerPos;
+    }
+
+    private void CurrentPlayerPos(Vector3 newPlayerPos)
+    {
+        playerPosition = newPlayerPos;
     }
 
     private void Update()
     {
-        if (!deathTimer.isFinished)
-        {
-            rigidbodyToMove.AddForce((player.transform.position - transform.position) * lookForce * Time.deltaTime, ForceMode2D.Impulse);
-        }
-        else
-        {
-            return;
-        }
+        rigidbodyToMove.AddForce((playerPosition - transform.position) * moveForce * Time.deltaTime, ForceMode2D.Impulse);
+    }
+
+    private void OnDestroy()
+    {
+        HiveMind.PlayerPositionChange += CurrentPlayerPos;
     }
 }

@@ -14,6 +14,8 @@ public class CamFollow : MonoBehaviour
 
     private Vector3 camOffset;
 
+    Vector3 currentVelocity;
+
     private void Start()
     {
         camOffset = new Vector3(0, 0, -camDistance);
@@ -23,17 +25,27 @@ public class CamFollow : MonoBehaviour
     {
         Vector3 playerSpeedOffset = new Vector3(player.GetComponent<Rigidbody2D>().linearVelocityX, 0, 0).normalized * lookAheadAmount;
 
-        if (targetPosition != null && player.GetComponent<Rigidbody2D>().linearVelocityX < lookAheadNegSpeedMin || player.GetComponent<Rigidbody2D>().linearVelocityX > lookAheadPosSpeedMin)
+        if (targetPosition != null && (player.GetComponent<Rigidbody2D>().linearVelocityX < lookAheadNegSpeedMin || player.GetComponent<Rigidbody2D>().linearVelocityX > lookAheadPosSpeedMin))
         {
-            transform.position = Vector3.Lerp(transform.position, targetPosition.transform.position + playerSpeedOffset + camOffset, lerpStrength);
+            transform.position = Vector3.SmoothDamp(
+                transform.position,
+                targetPosition.transform.position + playerSpeedOffset + camOffset,
+                ref currentVelocity,
+                lerpStrength
+                );
         }
         else
         {
-            transform.position = Vector3.Lerp(transform.position, targetPosition.transform.position + camOffset, lerpStrength);
+            transform.position = Vector3.SmoothDamp(
+                transform.position,
+                targetPosition.transform.position + playerSpeedOffset + camOffset,
+                ref currentVelocity,
+                lerpStrength
+                );
         }
     }
 
-    void FixedUpdate()
+    void LateUpdate()
     {
         FollowTarget();
     }

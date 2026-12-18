@@ -20,7 +20,15 @@ public class PlayerBoost : MonoBehaviour
     public float currentOverheat;
     private Vector3 mousePosition;
 
+    private bool boosting;
+
     private HealthComponent healthComponent;
+
+    private void Awake()
+    {
+        playerActions.FindAction("Boost").performed += context => HandleBoost(context.ReadValue<float>());
+        playerActions.FindAction("Boost").canceled += context => HandleBoost(context.ReadValue<float>());
+    }
 
     public void ReduceOverheat(float reduceAmount)
     {
@@ -54,14 +62,27 @@ public class PlayerBoost : MonoBehaviour
         }
     }
 
-    private void HandleBoost()
+    private void HandleBoost(float contextVal)
     {
-        if (playerFlyingActions.FindAction("Boost").IsPressed() && currentOverheat <= maxOverheat)
+        Debug.Log(contextVal);
+        if (contextVal > 0)
         {
-            playerRb.AddForce(thrusterRb.transform.up * boostForce * Time.deltaTime);
+            boosting = true;
+        }
+        else
+        {
+            boosting = false;
+        }
+    }
+
+    private void Boost()
+    {
+        if (boosting && currentOverheat <= maxOverheat)
+        {
+            playerRb.AddForce(thrusterRb.transform.up * boostForce, ForceMode2D.Force);
 
             currentOverheat += Time.deltaTime * overheatMult;
-            
+
             overheatCooldown.GetComponent<Timer>().StartTimer();
         }
     }
@@ -89,17 +110,17 @@ public class PlayerBoost : MonoBehaviour
         currentOverheat = 0;
     }
 
-    void Update()
+    void FixedUpdate()
     {
         if (player.GetComponent<PlayerMovement>().currentMovementState == MOVEMENT_STATE.FLYING && healthComponent.isAlive)
         {
             playerFlyingActions.Enable();
 
             MouseRotate();
-            
+
             BoostSpeedLimiter();
 
-            HandleBoost();
+            Boost();
 
             HandleCoolDown();
         }
@@ -108,5 +129,11 @@ public class PlayerBoost : MonoBehaviour
             playerFlyingActions.Disable();
             currentOverheat = 0;
         }
+    }
+
+    private void OnDestroy()
+    {
+        playerActions.FindAction("Boost").performed -= context => HandleBoost(context.ReadValue<float>());
+        playerActions.FindAction("Boost").canceled -= context => HandleBoost(context.ReadValue<float>());
     }
 }

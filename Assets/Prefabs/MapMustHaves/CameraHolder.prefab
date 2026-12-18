@@ -47,7 +47,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CamFollow
   targetPosition: {fileID: 0}
   player: {fileID: 0}
-  lerpStrength: 0.1
+  lerpStrength: 0.2
   camDistance: 100
   lookAheadAmount: 8
 --- !u!1 &4765458177486592439

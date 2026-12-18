@@ -17,6 +17,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float maxMovementSpeed = 12f;
     [SerializeField] private float jumpForce;
 
+    private float movementDir;
+
     public delegate void PlayerInteraction();
     public static event PlayerInteraction OnPlayerInteraction;
 
@@ -29,12 +31,19 @@ public class PlayerMovement : MonoBehaviour
         GROUNDED,
         FLYING
     }
-    
+
+    private void Awake()
+    {
+        playerActions.FindAction("Movement").performed += context => HandleMovement(context.ReadValue<Vector2>());
+        playerActions.FindAction("Jump").performed += context => HandleJump();
+        playerActions.FindAction("PickUp").performed += context => Interaction();
+    }
+
     void Start()
     {
         playerGroundedActions = playerActions.FindActionMap("Grounded");
-        playerActions.FindAction("PickUp").performed += context => Interaction();
         healthComponent = gameObject.GetComponent<HealthComponent>();
+        playerGroundedActions.Enable();
     }
 
     void MovementSpeedLimiter()
@@ -45,29 +54,15 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    void HandleMovement()
+    void HandleMovement(Vector2 dir)
     {
-        if (currentMovementState == MOVEMENT_STATE.GROUNDED && healthComponent.isAlive)
-        {
-            playerGroundedActions.Enable();
+        movementDir = dir.x;
+    }
 
-            if (playerGroundedActions.FindAction("MLeft").IsPressed())
-            {
-                playerRb.AddForce(Vector2.left * movementSpeed * Time.deltaTime);
-            }
-            else if(playerGroundedActions.FindAction("MRight").IsPressed())
-            {
-                playerRb.AddForce(Vector2.right * movementSpeed * Time.deltaTime);
-            }
-
-            if (playerGroundedActions.FindAction("Jump").WasPressedThisFrame())
-            {
-                playerRb.linearVelocityY = 0f;
-                playerRb.AddRelativeForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-            }
-
-            MovementSpeedLimiter();
-        }
+    void HandleJump()
+    {
+        playerRb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+        movementDir = 0;
     }
     
     void Interaction()
@@ -78,8 +73,19 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    void Update()
+    void FixedUpdate()
     {
-        HandleMovement();
+        if (currentMovementState == MOVEMENT_STATE.GROUNDED && healthComponent.isAlive)
+        {
+            playerRb.AddForceX(movementDir * movementSpeed, ForceMode2D.Force);
+            MovementSpeedLimiter();
+        }
+    }
+
+    private void OnDestroy()
+    {
+        playerActions.FindAction("Movement").performed -= context => HandleMovement(context.ReadValue<Vector2>());
+        playerActions.FindAction("Jump").performed -= context => HandleJump();
+        playerActions.FindAction("PickUp").performed -= context => Interaction();
     }
 }
