@@ -621,12 +621,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2824218691664120984}
-  - component: {fileID: 3498829275380498549}
-  - component: {fileID: 4544060448131821002}
-  - component: {fileID: 7968156616943124759}
-  - component: {fileID: 3049220304646876161}
-  - component: {fileID: 5713246363997282350}
-  - component: {fileID: 8553606088390769848}
+  - component: {fileID: 602213364097956536}
+  - component: {fileID: 3106666056200484792}
+  - component: {fileID: 214394726295717546}
+  - component: {fileID: 5069716635654347413}
+  - component: {fileID: 6180394271288631188}
   m_Layer: 0
   m_Name: BeeModel
   m_TagString: Untagged
@@ -658,7 +657,7 @@ Transform:
   - {fileID: 4418462956102350806}
   m_Father: {fileID: 6767736677364926808}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!70 &3498829275380498549
+--- !u!70 &602213364097956536
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -692,10 +691,10 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0010404587, y: 0.06043482}
-  m_Size: {x: 0.30990028, y: 0.74483013}
+  m_Offset: {x: 0.0010404587, y: 0.0022969246}
+  m_Size: {x: 0.30990028, y: 0.62855434}
   m_Direction: 0
---- !u!58 &4544060448131821002
+--- !u!58 &3106666056200484792
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -731,29 +730,34 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: -0.0028541088, y: 0.26656914}
   m_Radius: 0.17062092
---- !u!195 &7968156616943124759
-NavMeshAgent:
+--- !u!50 &214394726295717546
+Rigidbody2D:
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5051525285438823714}
-  m_Enabled: 1
-  m_AgentTypeID: -334000983
-  m_Radius: 0.3
-  m_Speed: 3.5
-  m_Acceleration: 8
-  avoidancePriority: 50
-  m_AngularSpeed: 120
-  m_StoppingDistance: 0
-  m_AutoTraverseOffMeshLink: 1
-  m_AutoBraking: 1
-  m_AutoRepath: 1
-  m_Height: 2
-  m_BaseOffset: 0
-  m_WalkableMask: 4294967295
-  m_ObstacleAvoidanceType: 4
---- !u!114 &3049220304646876161
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 0.2
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0.5
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &5069716635654347413
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -762,10 +766,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 5051525285438823714}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7e39f6090724e4a4a8aadeb042afa2bc, type: 3}
+  m_Script: {fileID: 11500000, guid: 7b4203f4a07d8fa49b5697c82b32c7d8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Extensions.AgentOverride2d
---- !u!114 &5713246363997282350
+  m_EditorClassIdentifier: Assembly-CSharp::FollowPlayerPosition
+  rigidbodyToMove: {fileID: 214394726295717546}
+  moveForce: 25
+--- !u!114 &6180394271288631188
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -774,24 +780,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5051525285438823714}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c7f4db162bab4443818dd13bed4b1dc, type: 3}
+  m_Script: {fileID: 11500000, guid: f07fc684ca2b9674cac4ee41f84f9a15, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Extensions.AgentRotateSmooth2d
-  angularSpeed: 10
---- !u!114 &8553606088390769848
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5051525285438823714}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: edf8dffe6b4b8cb48b24c5a14bf5574f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  navAgent: {fileID: 7968156616943124759}
-  moveSpeed: 1000
+  m_EditorClassIdentifier: Assembly-CSharp::TurningProjectile
+  projectileRigidbody: {fileID: 214394726295717546}
+  projectileType: 0
 --- !u!1 &6367467678164293462
 GameObject:
   m_ObjectHideFlags: 0

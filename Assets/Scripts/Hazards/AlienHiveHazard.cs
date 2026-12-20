@@ -9,7 +9,13 @@ public class AlienHiveHazard : MonoBehaviour
 
     void Start()
     {
+        GetComponent<Rigidbody2D>().bodyType = RigidbodyType2D.Static;
         beePool = GetComponent<GeneralObjectPool>();
+    }
+
+    private void Awake()
+    {
+        trigger.OnHazardTriggered += HiveFall;
     }
 
     private void HiveFall()
@@ -27,5 +33,10 @@ public class AlienHiveHazard : MonoBehaviour
         }
 
         Destroy(parent);
+    }
+
+    private void OnDestroy()
+    {
+        trigger.OnHazardTriggered -= HiveFall;
     }
 }

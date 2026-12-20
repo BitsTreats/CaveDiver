@@ -43,6 +43,7 @@ public class PlayerMovement : MonoBehaviour
     {
         playerGroundedActions = playerActions.FindActionMap("Grounded");
         healthComponent = gameObject.GetComponent<HealthComponent>();
+        playerRb = GetComponent<Rigidbody2D>();
         playerGroundedActions.Enable();
     }
 
@@ -61,8 +62,15 @@ public class PlayerMovement : MonoBehaviour
 
     void HandleJump()
     {
-        playerRb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-        movementDir = 0;
+        if (currentMovementState == MOVEMENT_STATE.GROUNDED && playerRb != null)
+        {
+            playerRb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            movementDir = 0;
+        }
+        else
+        {
+            return;
+        }
     }
     
     void Interaction()

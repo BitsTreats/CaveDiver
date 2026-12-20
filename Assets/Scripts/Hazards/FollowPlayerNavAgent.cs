@@ -6,8 +6,10 @@ public class FollowPlayerNavAgent : MonoBehaviour
 {
     [SerializeField] private NavMeshAgent navAgent;
     [SerializeField] private float moveSpeed;
+    [SerializeField] private float accelSpeed;
+    [SerializeField] private float turnSpeed;
 
-    private bool canFollow = true;
+    public bool canFollow = true;
 
     private Vector3 currentPlayerPos;
 
@@ -24,35 +26,35 @@ public class FollowPlayerNavAgent : MonoBehaviour
     private void Start()
     {
         navAgent.speed = moveSpeed;
+        navAgent.angularSpeed = turnSpeed;
+        navAgent.acceleration = accelSpeed;
     }
 
-    void Update()
+    void MovementSpeedLimiter()
+    {
+        if (navAgent.velocity.magnitude > moveSpeed)
+        {
+            navAgent.velocity = Vector3.ClampMagnitude(navAgent.velocity, moveSpeed);
+        }
+    }
+
+    void FixedUpdate()
     {
         if (canFollow)
         {
-            navAgent.velocity = (currentPlayerPos - navAgent.transform.position) * 2 * moveSpeed * Time.deltaTime;
-            float lookAngle = Vector2.SignedAngle(Vector2.up, currentPlayerPos - navAgent.transform.position);
-            navAgent.transform.eulerAngles = new Vector3(0, 0, lookAngle);
+            Vector3 moveDir = (currentPlayerPos - navAgent.transform.position).normalized;
+            float lookDir = Vector2.SignedAngle(Vector2.up, moveDir);
+            float currentLookDir = navAgent.transform.eulerAngles.z;
+            float newAngle = Mathf.MoveTowardsAngle(currentLookDir, lookDir, turnSpeed * Time.deltaTime);
+            navAgent.transform.rotation = Quaternion.Euler(0, 0, newAngle);
+            Vector3 followDir = Quaternion.Euler(0, 0, newAngle) * Vector3.up;
+            navAgent.velocity = followDir * moveSpeed;
+            MovementSpeedLimiter();
         }
     }
 
     private void OnDestroy()
     {
         HiveMind.PlayerPositionChange -= UpdatePlayerPos;
-    }
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        collision.gameObject.GetComponent<HealthComponent>().TakeDamage(10);
-        Destroy(gameObject);
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.GetComponent<HealthComponent>() == null && !collision.isTrigger && collision.GetComponent<Rigidbody2D>() == null)
-        {
-            canFollow = false;
-            navAgent.velocity = Vector3.zero;
-        }
     }
 }

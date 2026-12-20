@@ -64,7 +64,6 @@ public class PlayerBoost : MonoBehaviour
 
     private void HandleBoost(float contextVal)
     {
-        Debug.Log(contextVal);
         if (contextVal > 0)
         {
             boosting = true;

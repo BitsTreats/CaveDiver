@@ -12,24 +12,23 @@ public class TurningProjectile : MonoBehaviour
         ROCK
     }
 
-    void Start()
-    {
-        
-    }
-
     // Update is called once per frame
     void Update()
     {
-        float fallDirAngle = Vector2.SignedAngle(Vector2.up, projectileRigidbody.linearVelocity);
-
-        if (projectileRigidbody.linearVelocity.magnitude > 0)
+        if (projectileRigidbody != null)
         {
-            projectileRigidbody.transform.eulerAngles = new Vector3(0, 0, fallDirAngle);
+            float fallDirAngle = Vector2.SignedAngle(Vector2.up, projectileRigidbody.linearVelocity);
+
+            if (projectileRigidbody.linearVelocity.magnitude > 0)
+            {
+                projectileRigidbody.transform.eulerAngles = new Vector3(0, 0, fallDirAngle);
+            }
         }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        Debug.Log(collision.gameObject.name);
         switch (projectileType)
         {
             case PROJECTILETYPE.ARROW:
