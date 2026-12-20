@@ -12,7 +12,7 @@
                     "id": "a100bd48-7b16-4aa3-bbd4-516e9a3756bd",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "",
+                    "interactions": "Tap",
                     "initialStateCheck": false,
                     "priority": 0
                 },

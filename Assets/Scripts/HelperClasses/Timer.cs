@@ -70,7 +70,10 @@ public class Timer : MonoBehaviour
         {
             isFinished = true;
             isStarted = false;
-            if (OnTimerTimeOut != null) OnTimerTimeOut();
+            if (OnTimerTimeOut != null)
+            {
+                OnTimerTimeOut.Invoke();
+            }
             StopTimer();
         }
     }
@@ -85,7 +88,11 @@ public class Timer : MonoBehaviour
         {
             isFinished = true;
             isStarted = false;
-            if (OnTimerTimeOut != null) OnTimerTimeOut();
+            if (OnTimerTimeOut != null)
+            {
+                OnTimerTimeOut.Invoke();
+                Debug.Log("Time out invoked!");
+            }
             StartTimer();
         }
     }

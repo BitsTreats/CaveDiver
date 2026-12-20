@@ -642,7 +642,7 @@ Transform:
   m_GameObject: {fileID: 5051525285438823714}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -771,6 +771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FollowPlayerPosition
   rigidbodyToMove: {fileID: 214394726295717546}
   moveForce: 25
+  isSpeedLimited: 0
 --- !u!114 &6180394271288631188
 MonoBehaviour:
   m_ObjectHideFlags: 0

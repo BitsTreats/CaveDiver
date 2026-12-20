@@ -32,11 +32,11 @@ public class PlayerMovement : MonoBehaviour
         FLYING
     }
 
-    private void Awake()
+    private void OnEnable()
     {
-        playerActions.FindAction("Movement").performed += context => HandleMovement(context.ReadValue<Vector2>());
-        playerActions.FindAction("Jump").performed += context => HandleJump();
-        playerActions.FindAction("PickUp").performed += context => Interaction();
+        playerActions.FindAction("Movement").performed += HandleMovement;
+        playerActions.FindAction("Jump").started += HandleJump;
+        playerActions.FindAction("PickUp").performed += Interaction;
     }
 
     void Start()
@@ -55,16 +55,18 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    void HandleMovement(Vector2 dir)
+    void HandleMovement(InputAction.CallbackContext context)
     {
+        Vector2 dir = context.ReadValue<Vector2>();
         movementDir = dir.x;
     }
 
-    void HandleJump()
+    void HandleJump(InputAction.CallbackContext context)
     {
         if (currentMovementState == MOVEMENT_STATE.GROUNDED && playerRb != null)
         {
-            playerRb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            playerRb.linearVelocityY = 0f;
+            playerRb.AddForceY(jumpForce, ForceMode2D.Impulse);
             movementDir = 0;
         }
         else
@@ -73,7 +75,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
     
-    void Interaction()
+    void Interaction(InputAction.CallbackContext context)
     {
         if (OnPlayerInteraction != null && healthComponent.isAlive)
         {
@@ -90,10 +92,10 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    private void OnDestroy()
+    private void OnDisable()
     {
-        playerActions.FindAction("Movement").performed -= context => HandleMovement(context.ReadValue<Vector2>());
-        playerActions.FindAction("Jump").performed -= context => HandleJump();
-        playerActions.FindAction("PickUp").performed -= context => Interaction();
+        playerActions.FindAction("Movement").performed -= HandleMovement;
+        playerActions.FindAction("Jump").started -= HandleJump;
+        playerActions.FindAction("PickUp").performed -= Interaction;
     }
 }

@@ -6,11 +6,11 @@ public class GroundCheck : MonoBehaviour
     [SerializeField] private GameObject thrusters;
     [SerializeField] private LayerMask groundMask;
 
-    public bool isGrounded = true;
+    public bool isGrounded = false;
 
     private void Update()
     {
-        if (Physics2D.CircleCast(transform.position, transform.lossyScale.x, -Vector2.up, 0, groundMask))
+        if (Physics2D.CircleCast(transform.position, transform.lossyScale.x, -Vector2.up, 0, groundMask).collider != null)
         {
             isGrounded = true;
             player.GetComponent<PlayerBoost>().ReduceOverheat(100);
@@ -22,11 +22,5 @@ public class GroundCheck : MonoBehaviour
             isGrounded = false;
             player.GetComponent<PlayerMovement>().currentMovementState = PlayerMovement.MOVEMENT_STATE.FLYING;
         }
-    }
-
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, transform.lossyScale.x);
     }
 }

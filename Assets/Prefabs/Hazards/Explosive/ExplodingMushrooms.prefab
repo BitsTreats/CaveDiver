@@ -4852,7 +4852,7 @@ GameObject:
   - component: {fileID: 874606692942128021}
   - component: {fileID: 1176354158049452237}
   - component: {fileID: 6769061950709394394}
-  - component: {fileID: 135843422615027261}
+  - component: {fileID: 5018492683858973872}
   m_Layer: 0
   m_Name: Explosion
   m_TagString: Untagged
@@ -4970,7 +4970,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!114 &135843422615027261
+--- !u!114 &5018492683858973872
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4979,12 +4979,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 8513100162922875225}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 84549d5b21042544dbc6c33fc93d9ada, type: 3}
+  m_Script: {fileID: 11500000, guid: e82d2dfe93086a249bffa52223d6916d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PushOrPullArea
-  type: 0
-  areaStrengthAgainstPlayer: 100
-  areaStrengthAgainstEnviroment: 100
+  m_EditorClassIdentifier: Assembly-CSharp::Explosion
+  parentObject: {fileID: 9160337151639648897}
+  explosionArea: {fileID: 8513100162922875225}
+  explosionPower: 30
+  explosionTrigger: {fileID: 3006144878362715227}
+  explosionLifeTimer: {fileID: 8623527461634663000}
 --- !u!1 &8887628042689434480
 GameObject:
   m_ObjectHideFlags: 0
@@ -5085,8 +5087,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8516701266338516451}
-  - component: {fileID: 3848723265497309905}
-  - component: {fileID: 3873911230194477843}
+  - component: {fileID: 8623527461634663000}
   m_Layer: 0
   m_Name: ExplodingMushrooms
   m_TagString: Untagged
@@ -5112,23 +5113,7 @@ Transform:
   - {fileID: 7147772193199835940}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &3848723265497309905
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9160337151639648897}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9efad9934d25f944f894a09e310d5a5a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  explosion: {fileID: 6769061950709394394}
-  trigger: {fileID: 3006144878362715227}
-  model: {fileID: 3895222373718732684}
-  explosionLifespanTimer: {fileID: 3873911230194477843}
---- !u!114 &3873911230194477843
+--- !u!114 &8623527461634663000
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5140,6 +5125,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ffa9670116b48ba4fa1464de5d98d302, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
-  durationInSeconds: 0.15
+  durationInSeconds: 0.1
   timerType: 0
   trigger: {fileID: 0}

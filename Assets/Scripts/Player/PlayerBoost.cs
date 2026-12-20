@@ -24,10 +24,10 @@ public class PlayerBoost : MonoBehaviour
 
     private HealthComponent healthComponent;
 
-    private void Awake()
+    private void OnEnable()
     {
-        playerActions.FindAction("Boost").performed += context => HandleBoost(context.ReadValue<float>());
-        playerActions.FindAction("Boost").canceled += context => HandleBoost(context.ReadValue<float>());
+        playerActions.FindAction("Boost").performed += HandleBoost;
+        playerActions.FindAction("Boost").canceled += HandleBoost;
     }
 
     public void ReduceOverheat(float reduceAmount)
@@ -62,8 +62,10 @@ public class PlayerBoost : MonoBehaviour
         }
     }
 
-    private void HandleBoost(float contextVal)
+    private void HandleBoost(InputAction.CallbackContext context)
     {
+        float contextVal = context.ReadValue<float>();
+
         if (contextVal > 0)
         {
             boosting = true;
@@ -132,7 +134,7 @@ public class PlayerBoost : MonoBehaviour
 
     private void OnDestroy()
     {
-        playerActions.FindAction("Boost").performed -= context => HandleBoost(context.ReadValue<float>());
-        playerActions.FindAction("Boost").canceled -= context => HandleBoost(context.ReadValue<float>());
+        playerActions.FindAction("Boost").performed -= HandleBoost;
+        playerActions.FindAction("Boost").canceled -= HandleBoost;
     }
 }
