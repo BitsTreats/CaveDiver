@@ -570,7 +570,8 @@ MonoBehaviour:
   - {fileID: 6713410172428294815}
   - {fileID: 9032371219836357024}
   spikes: {fileID: 6018630803256197158}
-  spikeSpeed: 10
+  stabSpeed: 10
+  retractSpeed: 0.5
   trigger: {fileID: 8467437081562667141}
 --- !u!1 &2887614829077612222
 GameObject:

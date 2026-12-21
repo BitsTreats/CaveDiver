@@ -8,14 +8,14 @@ public class ReusableHazardTrigger : MonoBehaviour
 
     [SerializeField] Timer cooldownTimer;
 
-    private void OnEnable()
+    private void Awake()
     {
         cooldownTimer.OnTimerTimeOut += RearmTrigger;
     }
 
     void RearmTrigger()
     {
-        gameObject.GetComponent<BoxCollider2D>().enabled = true;
+        gameObject.GetComponent<Collider2D>().enabled = true;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -26,10 +26,10 @@ public class ReusableHazardTrigger : MonoBehaviour
         }
 
         cooldownTimer.StartTimer();
-        gameObject.GetComponent<BoxCollider2D>().enabled = false;
+        gameObject.GetComponent<Collider2D>().enabled = false;
     }
 
-    private void OnDisable()
+    private void OnDestroy()
     {
         cooldownTimer.OnTimerTimeOut -= RearmTrigger;
     }

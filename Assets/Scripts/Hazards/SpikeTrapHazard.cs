@@ -4,14 +4,14 @@ public class SpikeTrapHazard : MonoBehaviour
 {
     [SerializeField] Transform[] spikePositions;
     [SerializeField] GameObject spikes;
-    [SerializeField] float spikeSpeed;
+    [SerializeField] float stabSpeed;
+    [SerializeField] float retractSpeed;
     [SerializeField] ReusableHazardTrigger trigger;
 
-    private bool isAtTop = false;
     private bool canStab = false;
     private float lerpSpeed = 0;
 
-    private void OnEnable()
+    private void Awake()
     {
         trigger.OnTriggerTriggered += AllowedToStab;
     }
@@ -23,53 +23,41 @@ public class SpikeTrapHazard : MonoBehaviour
 
     void SpikeStab()
     {
-        spikes.transform.position = Vector3.Lerp(spikes.transform.position, spikePositions[1].position, lerpSpeed);
+        spikes.transform.position = Vector3.Lerp(spikePositions[0].position, spikePositions[1].position, lerpSpeed);
 
-        if (spikes.transform.position == spikePositions[1].position && !isAtTop)
+        if (spikes.transform.position == spikePositions[1].position)
         {
-            lerpSpeed = 0;
-            isAtTop = true;
             canStab = false;
         }
     }
 
     void SpikeReset()
     {
-        spikes.transform.position = Vector3.Lerp(spikes.transform.position, spikePositions[0].position, lerpSpeed);
-
-        if (spikes.transform.position == spikePositions[0].position && isAtTop)
-        {
-            lerpSpeed = 0;
-            isAtTop = false;
-        }
+        spikes.transform.position = Vector3.Lerp(spikePositions[0].position, spikePositions[1].position, lerpSpeed);
     }
 
     private void Update()
     {
-        if (!isAtTop && canStab)
+        if (canStab)
         {
             SpikeStab();
         }
-        else if (isAtTop && !canStab)
+        else if (!canStab)
         {
             SpikeReset();
         }
-        else
-        {
-            return;
-        }
 
-        if (canStab)
+        if (lerpSpeed < 1 && canStab)
         {
-            lerpSpeed += spikeSpeed * Time.deltaTime;
+            lerpSpeed += Time.deltaTime * stabSpeed;
         }
-        else
+        else if (lerpSpeed > 0 && !canStab)
         {
-            lerpSpeed -= spikeSpeed * Time.deltaTime;
+            lerpSpeed -= Time.deltaTime * retractSpeed;
         }
     }
 
-    private void OnDisable()
+    private void OnDestroy()
     {
         trigger.OnTriggerTriggered -= AllowedToStab;
     }
