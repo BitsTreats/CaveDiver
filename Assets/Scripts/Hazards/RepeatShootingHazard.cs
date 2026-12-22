@@ -33,7 +33,8 @@ public class RepeatShootingHazard : MonoBehaviour
     {
         Vector3 lookDir = currentPlayerPosition - gameObject.transform.position;
         float lookAngle = Vector2.SignedAngle(Vector2.up, lookDir);
-        gameObject.transform.eulerAngles = new Vector3(0, 0, lookAngle);
+        float clampedAngle = Mathf.Clamp(lookAngle, -30, 30);
+        gameObject.transform.eulerAngles = new Vector3(0, 0, clampedAngle);
     }
 
     private void Start()

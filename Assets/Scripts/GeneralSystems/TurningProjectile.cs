@@ -12,8 +12,7 @@ public class TurningProjectile : MonoBehaviour
         ROCK
     }
 
-    // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         if (projectileRigidbody != null)
         {
