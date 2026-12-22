@@ -91,7 +91,6 @@ public class Timer : MonoBehaviour
             if (OnTimerTimeOut != null)
             {
                 OnTimerTimeOut.Invoke();
-                Debug.Log("Time out invoked!");
             }
             StartTimer();
         }

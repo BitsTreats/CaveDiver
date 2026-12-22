@@ -760,7 +760,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   trigger: {fileID: 9076291786191746440}
   swingingBody: {fileID: 1144675606864131312}
-  swingSpeed: 2
+  swingSpeed: 3
 --- !u!1 &2738102324693194248
 GameObject:
   m_ObjectHideFlags: 0

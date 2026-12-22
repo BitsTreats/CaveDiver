@@ -20,7 +20,6 @@ public class SwingingHazard : MonoBehaviour
     {
         swingingBody.GetComponent<Rigidbody2D>().bodyType = RigidbodyType2D.Dynamic;
         swingingBody.GetComponent<Rigidbody2D>().AddForceX(swingSpeed * swingingBody.GetComponent<Rigidbody2D>().mass, ForceMode2D.Impulse);
-        Debug.Log(swingingBody.GetComponent<Rigidbody2D>().linearVelocity);
     }
 
     private void OnDisable()
