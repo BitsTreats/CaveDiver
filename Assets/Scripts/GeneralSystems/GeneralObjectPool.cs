@@ -6,15 +6,19 @@ public class GeneralObjectPool : MonoBehaviour
     [SerializeField] public GameObject objectToPool;
     [SerializeField] public int poolAmount;
 
-    private Queue<GameObject> objectPool = new Queue<GameObject>();
+    public Queue<GameObject> objectPool = new Queue<GameObject>();
 
     public void CreatePooledObjects()
     {
         for (int i = 1; i <= poolAmount; i++)
         {
-            var newSpike = Instantiate(objectToPool);
-            newSpike.SetActive(false);
-            objectPool.Enqueue(newSpike);
+            var newObject = Instantiate(objectToPool);
+            newObject.SetActive(false);
+            if (newObject.GetComponent<TurningProjectile>() != null)
+            {
+                newObject.GetComponent<TurningProjectile>().parentPool = this;
+            }
+            objectPool.Enqueue(newObject);
         }
     }
 
@@ -22,13 +26,34 @@ public class GeneralObjectPool : MonoBehaviour
     {
         if (objectPool.Count > 0)
         {
-            var spike = objectPool.Dequeue();
-            spike.SetActive(true);
-            return spike;
+            var newObject = objectPool.Dequeue();
+            newObject.SetActive(true);
+            return newObject;
         }
         else
         {
-            return Instantiate(objectToPool);
+            var newObject = Instantiate(objectToPool);
+            newObject.SetActive(false);
+            if (newObject.GetComponent<TurningProjectile>() != null)
+            {
+                newObject.GetComponent<TurningProjectile>().parentPool = this;
+            }
+
+            return Instantiate(newObject);
+        }
+    }
+
+    public void ReturnObject(GameObject pooledObject)
+    {
+        pooledObject.SetActive(false);
+        objectPool.Enqueue(pooledObject);
+    }
+
+    private void OnDisable()
+    {
+        foreach (var pooledObject in objectPool)
+        {
+            Destroy(pooledObject);
         }
     }
 }

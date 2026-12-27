@@ -4,6 +4,8 @@ public class TurningProjectile : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D projectileRigidbody;
     [SerializeField] private PROJECTILETYPE projectileType;
+    [SerializeField] private bool isReusable;
+    [HideInInspector] public GeneralObjectPool parentPool;
 
     private enum PROJECTILETYPE
     {
@@ -12,7 +14,7 @@ public class TurningProjectile : MonoBehaviour
         ROCK
     }
 
-    void FixedUpdate()
+    void Update()
     {
         if (projectileRigidbody != null)
         {
@@ -34,18 +36,40 @@ public class TurningProjectile : MonoBehaviour
                 if (projectileRigidbody.linearVelocity.magnitude > 1 && collision.gameObject.GetComponent<HealthComponent>() != null)
                 {
                     collision.gameObject.GetComponent<HealthComponent>().TakeDamage(10);
-                    Destroy(gameObject);
+                    if (isReusable)
+                    {
+                        parentPool.ReturnObject(gameObject);
+                    }
+                    else
+                    {
+                        Destroy(gameObject);
+                    }
+                    
                 }
                 break;
             case PROJECTILETYPE.SPIKE:
                 if (projectileRigidbody.linearVelocity.magnitude > 1 && collision.gameObject.GetComponent<HealthComponent>() != null)
                 {
                     collision.gameObject.GetComponent<HealthComponent>().TakeDamage(10);
-                    Destroy(gameObject);
+                    if (isReusable)
+                    {
+                        parentPool.ReturnObject(gameObject);
+                    }
+                    else
+                    {
+                        Destroy(gameObject);
+                    }
                 }
                 else if (!collision.gameObject.CompareTag("SpikeProjectile") && !collision.collider.isTrigger)
                 {
-                    Destroy(gameObject);
+                    if (isReusable)
+                    {
+                        parentPool.ReturnObject(gameObject);
+                    }
+                    else
+                    {
+                        Destroy(gameObject);
+                    }
                 }
                 break;
             case PROJECTILETYPE.ROCK:
@@ -69,11 +93,25 @@ public class TurningProjectile : MonoBehaviour
                 if (projectileRigidbody.linearVelocity.magnitude > 1 && collision.gameObject.GetComponent<HealthComponent>() != null)
                 {
                     collision.gameObject.GetComponent<HealthComponent>().TakeDamage(10);
-                    Destroy(gameObject);
+                    if (isReusable)
+                    {
+                        parentPool.ReturnObject(gameObject);
+                    }
+                    else
+                    {
+                        Destroy(gameObject);
+                    }
                 }
                 else if (!collision.gameObject.CompareTag("SpikeProjectile") && !collision.isTrigger)
                 {
-                    Destroy(gameObject);
+                    if (isReusable)
+                    {
+                        parentPool.ReturnObject(gameObject);
+                    }
+                    else
+                    {
+                        Destroy(gameObject);
+                    }
                 }
                 break;
             case PROJECTILETYPE.ROCK:

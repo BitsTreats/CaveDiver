@@ -576,7 +576,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
@@ -594,6 +594,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TurningProjectile
   projectileRigidbody: {fileID: 7688741011154202398}
   projectileType: 1
+  isReusable: 1
+  parentPool: {fileID: 0}
 --- !u!1 &9139674328301780289
 GameObject:
   m_ObjectHideFlags: 0
