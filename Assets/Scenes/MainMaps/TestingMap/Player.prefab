@@ -496,7 +496,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   groundLayer:
     serializedVersion: 2
-    m_Bits: 8
+    m_Bits: 72
   playerMovement: {fileID: 4186701567841251864}
 --- !u!114 &809193234128508331
 MonoBehaviour:

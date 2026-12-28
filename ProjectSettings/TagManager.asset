@@ -9,7 +9,8 @@ TagManager:
   - Planet
   - CamFollowPos
   - SpikeProjectile
-  - WinePiece
+  - VinePiece
+  - Hazard
   layers:
   - Default
   - TransparentFX
@@ -17,7 +18,7 @@ TagManager:
   - Ground
   - Water
   - UI
-  - 
+  - IgnoreCrash
   - 
   - 
   - 
