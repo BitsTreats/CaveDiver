@@ -9,6 +9,7 @@ public class RopeGenerator : MonoBehaviour
     [SerializeField] Transform endPoint;
     [SerializeField] GeneralObjectPool ropePiecePool;
     [SerializeField] GameObject ropePiecePrefab;
+    [Range(0.1f, 10f)]
     [SerializeField] float ropePieceDistance;
     [SerializeField] ROPETYPE ropeType;
     [SerializeField] float ropeMass = 0.01f;
