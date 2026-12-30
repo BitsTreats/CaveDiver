@@ -5009,6 +5009,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4293346259024064621}
+  - component: {fileID: 4141676795871758546}
   m_Layer: 0
   m_Name: ThornyVine
   m_TagString: Untagged
@@ -5035,6 +5036,69 @@ Transform:
   - {fileID: 5678374422292498243}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &4141676795871758546
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5036511459628723859}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 2.6529386, y: 1.5253133}
+      - {x: 1.6106185, y: 0.9024632}
+      - {x: 0.73324305, y: -0.18776566}
+      - {x: -0.7986996, y: 0.41243523}
+      - {x: -2.7616637, y: -0.588576}
+      - {x: -3.8946474, y: -0.50540483}
+      - {x: -4.026211, y: -1.8248392}
+      - {x: -2.9909165, y: -2.348356}
+      - {x: -1.6914167, y: -1.6632566}
+      - {x: 0.0382421, y: -1.8205838}
+      - {x: 0.7162055, y: -1.0872105}
+      - {x: 1.4291732, y: -1.4149967}
+      - {x: 2.2874506, y: -1.195364}
+      - {x: 3.967329, y: -0.2248742}
+      - {x: 4.3398714, y: 1.2523711}
+      - {x: 3.75402, y: 1.6955047}
+  m_UseDelaunayMesh: 1
 --- !u!1 &5055269072654262426
 GameObject:
   m_ObjectHideFlags: 0
