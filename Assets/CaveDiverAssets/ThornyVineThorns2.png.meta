@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 6d347fb55a93ce346b04845bfeceb40f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 610990032879774129
+    second: ThornyVineThorns2_0
+  - first:
+      213: -1121764533172009330
+    second: ThornyVineThorns2_1
+  - first:
+      213: 4067502522477354696
+    second: ThornyVineThorns2_2
+  - first:
+      213: 8103717950183846928
+    second: ThornyVineThorns2_3
+  - first:
+      213: -6679406489981921906
+    second: ThornyVineThorns2_4
+  - first:
+      213: -5625742289767380254
+    second: ThornyVineThorns2_5
+  - first:
+      213: 230676577474616758
+    second: ThornyVineThorns2_6
+  - first:
+      213: 3412632852179488594
+    second: ThornyVineThorns2_7
+  - first:
+      213: -4994431169724997491
+    second: ThornyVineThorns2_8
+  - first:
+      213: -6437312954007698776
+    second: ThornyVineThorns2_9
+  - first:
+      213: 8591137254871505888
+    second: ThornyVineThorns2_10
+  - first:
+      213: 7985293821263878768
+    second: ThornyVineThorns2_11
+  - first:
+      213: 2962762774636885222
+    second: ThornyVineThorns2_12
+  - first:
+      213: -9080306417845416654
+    second: ThornyVineThorns2_13
+  - first:
+      213: -3484643905184787163
+    second: ThornyVineThorns2_14
+  - first:
+      213: -285996360287325666
+    second: ThornyVineThorns2_15
+  - first:
+      213: 4427081326611192776
+    second: ThornyVineThorns2_16
+  - first:
+      213: 3520575704275190704
+    second: ThornyVineThorns2_17
+  - first:
+      213: 4938677585193371524
+    second: ThornyVineThorns2_18
+  - first:
+      213: 3987746117488085803
+    second: ThornyVineThorns2_19
+  - first:
+      213: 8432991020167211688
+    second: ThornyVineThorns2_20
+  - first:
+      213: 4762692675269604836
+    second: ThornyVineThorns2_21
+  - first:
+      213: 4804854746268215870
+    second: ThornyVineThorns2_22
+  - first:
+      213: 3168331616212886907
+    second: ThornyVineThorns2_23
+  - first:
+      213: 3556348672100060630
+    second: ThornyVineThorns2_24
+  - first:
+      213: 5925353295852860705
+    second: ThornyVineThorns2_25
+  - first:
+      213: 9144389470113796043
+    second: ThornyVineThorns2_26
+  - first:
+      213: -6742721468996405536
+    second: ThornyVineThorns2_27
+  - first:
+      213: -8497031457238720719
+    second: ThornyVineThorns2_28
+  - first:
+      213: 7079718006066046076
+    second: ThornyVineThorns2_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ThornyVineThorns2_0
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 701
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b96a1f923caa7800800000000000000
+      internalID: 610990032879774129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_1
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 721
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8686a6b911be60f0800000000000000
+      internalID: -1121764533172009330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 654
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce944f5efba27830800000000000000
+      internalID: 4067502522477354696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_3
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 662
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0143aa45a80367070800000000000000
+      internalID: 8103717950183846928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_4
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 682
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e855036bf2bfd43a0800000000000000
+      internalID: -6679406489981921906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_5
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 631
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eac584a1395de1b0800000000000000
+      internalID: -5625742289767380254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_6
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 638
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd90620027833300800000000000000
+      internalID: 230676577474616758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_7
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 625
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f8cf68f7b1c5f20800000000000000
+      internalID: 3412632852179488594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_8
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 579
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d802761105730bab0800000000000000
+      internalID: -4994431169724997491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 581
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2c95489f11aa6a0800000000000000
+      internalID: -6437312954007698776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_10
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 592
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb9d35c0d9d93770800000000000000
+      internalID: 8591137254871505888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_11
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 583
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a1e8b2c6671de60800000000000000
+      internalID: 7985293821263878768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_12
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 601
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e47bffcb09dd1920800000000000000
+      internalID: 2962762774636885222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 561
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dcf982c654cf180800000000000000
+      internalID: -9080306417845416654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_14
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 547
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5251bb6a4de04afc0800000000000000
+      internalID: -3484643905184787163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_15
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 534
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12f40a53dfe70cf0800000000000000
+      internalID: -285996360287325666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_16
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 534
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbdc68c207207d30800000000000000
+      internalID: 4427081326611192776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_17
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 532
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3813243f89bd030800000000000000
+      internalID: 3520575704275190704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_18
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 560
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48782a5f815b98440800000000000000
+      internalID: 4938677585193371524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 497
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b025347f1575730800000000000000
+      internalID: 3987746117488085803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_20
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 478
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa202727a0080570800000000000000
+      internalID: 8432991020167211688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_21
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 498
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5bccb11cb781240800000000000000
+      internalID: 4762692675269604836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_22
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 435
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aaaac3fe54ea240800000000000000
+      internalID: 4804854746268215870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_23
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 462
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75220381dc28fb20800000000000000
+      internalID: 3168331616212886907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_24
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 419
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddc4f16640ba5130800000000000000
+      internalID: 3556348672100060630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_25
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 408
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125ffffbd651b3250800000000000000
+      internalID: 5925353295852860705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_26
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 421
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf84f526c567ee70800000000000000
+      internalID: 9144389470113796043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_27
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 371
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6b1156c8a0d62a0800000000000000
+      internalID: -6742721468996405536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_28
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 378
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f57f9a8ea741a80800000000000000
+      internalID: -8497031457238720719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornyVineThorns2_29
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 342
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74e08d3406304260800000000000000
+      internalID: 7079718006066046076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ThornyVineThorns2_0: 610990032879774129
+      ThornyVineThorns2_1: -1121764533172009330
+      ThornyVineThorns2_10: 8591137254871505888
+      ThornyVineThorns2_11: 7985293821263878768
+      ThornyVineThorns2_12: 2962762774636885222
+      ThornyVineThorns2_13: -9080306417845416654
+      ThornyVineThorns2_14: -3484643905184787163
+      ThornyVineThorns2_15: -285996360287325666
+      ThornyVineThorns2_16: 4427081326611192776
+      ThornyVineThorns2_17: 3520575704275190704
+      ThornyVineThorns2_18: 4938677585193371524
+      ThornyVineThorns2_19: 3987746117488085803
+      ThornyVineThorns2_2: 4067502522477354696
+      ThornyVineThorns2_20: 8432991020167211688
+      ThornyVineThorns2_21: 4762692675269604836
+      ThornyVineThorns2_22: 4804854746268215870
+      ThornyVineThorns2_23: 3168331616212886907
+      ThornyVineThorns2_24: 3556348672100060630
+      ThornyVineThorns2_25: 5925353295852860705
+      ThornyVineThorns2_26: 9144389470113796043
+      ThornyVineThorns2_27: -6742721468996405536
+      ThornyVineThorns2_28: -8497031457238720719
+      ThornyVineThorns2_29: 7079718006066046076
+      ThornyVineThorns2_3: 8103717950183846928
+      ThornyVineThorns2_4: -6679406489981921906
+      ThornyVineThorns2_5: -5625742289767380254
+      ThornyVineThorns2_6: 230676577474616758
+      ThornyVineThorns2_7: 3412632852179488594
+      ThornyVineThorns2_8: -4994431169724997491
+      ThornyVineThorns2_9: -6437312954007698776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

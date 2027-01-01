@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: bf1e221eca533d943b6f6ab579fb0700
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7981291578558292033
+    second: SpikeBallSpikeTop_0
+  - first:
+      213: 6175869189861957885
+    second: SpikeBallSpikeTop_1
+  - first:
+      213: -1586652250068855687
+    second: SpikeBallSpikeTop_2
+  - first:
+      213: 3952311489669730206
+    second: SpikeBallSpikeTop_3
+  - first:
+      213: 6614033915280072869
+    second: SpikeBallSpikeTop_4
+  - first:
+      213: -8562828005284976862
+    second: SpikeBallSpikeTop_5
+  - first:
+      213: -8047729627605661063
+    second: SpikeBallSpikeTop_6
+  - first:
+      213: -1261596750123938088
+    second: SpikeBallSpikeTop_7
+  - first:
+      213: 8775921477928709016
+    second: SpikeBallSpikeTop_8
+  - first:
+      213: -4910028528033928291
+    second: SpikeBallSpikeTop_9
+  - first:
+      213: -2489786251667434306
+    second: SpikeBallSpikeTop_10
+  - first:
+      213: -6258335968280732839
+    second: SpikeBallSpikeTop_11
+  - first:
+      213: 4534578349473311203
+    second: SpikeBallSpikeTop_12
+  - first:
+      213: -5982547272193867732
+    second: SpikeBallSpikeTop_13
+  - first:
+      213: -7865108420792399371
+    second: SpikeBallSpikeTop_14
+  - first:
+      213: 723992875816395678
+    second: SpikeBallSpikeTop_15
+  - first:
+      213: -711705998145064138
+    second: SpikeBallSpikeTop_16
+  - first:
+      213: 9046049051812746052
+    second: SpikeBallSpikeTop_17
+  - first:
+      213: 4395576516290546295
+    second: SpikeBallSpikeTop_18
+  - first:
+      213: -8115904967129061098
+    second: SpikeBallSpikeTop_19
+  - first:
+      213: 581780507187546946
+    second: SpikeBallSpikeTop_20
+  - first:
+      213: 2583188730002722011
+    second: SpikeBallSpikeTop_21
+  - first:
+      213: 8355600168632701064
+    second: SpikeBallSpikeTop_22
+  - first:
+      213: -6990598484488521160
+    second: SpikeBallSpikeTop_23
+  - first:
+      213: -111250537177090138
+    second: SpikeBallSpikeTop_24
+  - first:
+      213: 6152539589535620560
+    second: SpikeBallSpikeTop_25
+  - first:
+      213: 120705967159491361
+    second: SpikeBallSpikeTop_26
+  - first:
+      213: -3532491447889750417
+    second: SpikeBallSpikeTop_27
+  - first:
+      213: -6968993780962712460
+    second: SpikeBallSpikeTop_28
+  - first:
+      213: -8456818846100246892
+    second: SpikeBallSpikeTop_29
+  - first:
+      213: 6101546452578835009
+    second: SpikeBallSpikeTop_30
+  - first:
+      213: -7272844462431739483
+    second: SpikeBallSpikeTop_31
+  - first:
+      213: -6207058167537972635
+    second: SpikeBallSpikeTop_32
+  - first:
+      213: -4019554045134922256
+    second: SpikeBallSpikeTop_33
+  - first:
+      213: -2895768812064950461
+    second: SpikeBallSpikeTop_34
+  - first:
+      213: 7880437638591324557
+    second: SpikeBallSpikeTop_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_0
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 612
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf57339891cc3190800000000000000
+      internalID: -7981291578558292033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_1
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 612
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df060099e4815b550800000000000000
+      internalID: 6175869189861957885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 511
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974529c5f241bf9e0800000000000000
+      internalID: -1586652250068855687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_3
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 516
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f857f0c5e69d630800000000000000
+      internalID: 3952311489669730206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_4
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 489
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0a7a4adc4c9cb50800000000000000
+      internalID: 6614033915280072869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_5
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 489
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e8380c49ba2980800000000000000
+      internalID: -8562828005284976862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_6
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 516
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a8d2ada88b05090800000000000000
+      internalID: -8047729627605661063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_7
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 511
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de4313a078ed7ee0800000000000000
+      internalID: -1261596750123938088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_8
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 445
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b69ac56165ac970800000000000000
+      internalID: 8775921477928709016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_9
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 439
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9be08571131cdbb0800000000000000
+      internalID: -4910028528033928291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_10
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 439
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb416b67890827dd0800000000000000
+      internalID: -2489786251667434306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_11
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 445
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b939d489ce529a0800000000000000
+      internalID: -6258335968280732839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_12
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 393
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9a88ecbfe0eee30800000000000000
+      internalID: 4534578349473311203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_13
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 381
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2007ece3f8b9fca0800000000000000
+      internalID: -5982547272193867732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_14
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 381
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f94cbaff8589d290800000000000000
+      internalID: -7865108420792399371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_15
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 393
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9323f64fa32c0a00800000000000000
+      internalID: 723992875816395678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 362
+        width: 50
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6337c0c5a238f16f0800000000000000
+      internalID: -711705998145064138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_17
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 362
+        width: 50
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443de024fa50a8d70800000000000000
+      internalID: 9046049051812746052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 304
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a0c848d89300d30800000000000000
+      internalID: 4395576516290546295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_19
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 338
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619a17bae638e5f80800000000000000
+      internalID: -8115904967129061098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_20
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 338
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b0924f946e21800800000000000000
+      internalID: 581780507187546946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_21
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 304
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcca9fa67459d320800000000000000
+      internalID: 2583188730002722011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_22
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 300
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880db80651e05f370800000000000000
+      internalID: 8355600168632701064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_23
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 290
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a7da457b76cfe90800000000000000
+      internalID: -6990598484488521160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_24
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 290
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7fc72d932c47ef0800000000000000
+      internalID: -111250537177090138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_25
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 300
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd5cccb826326550800000000000000
+      internalID: 6152539589535620560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_26
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 206
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bbfc60075dca100800000000000000
+      internalID: 120705967159491361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_27
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 232
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f661d6c7eb11afec0800000000000000
+      internalID: -3532491447889750417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_28
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 225
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474afcb5419294f90800000000000000
+      internalID: -6968993780962712460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_29
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 225
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ead5cc01853aa80800000000000000
+      internalID: -8456818846100246892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_30
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 232
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a9186db2c0da450800000000000000
+      internalID: 6101546452578835009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_31
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 206
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1e61e9e7aa11b90800000000000000
+      internalID: -7272844462431739483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_32
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 140
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a46b7ab791cd9a0800000000000000
+      internalID: -6207058167537972635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_33
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 86
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd9f3874eca738c0800000000000000
+      internalID: -4019554045134922256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_34
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 86
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347b63d9b9920d7d0800000000000000
+      internalID: -2895768812064950461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeBallSpikeTop_35
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 140
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81aadaa740fc5d60800000000000000
+      internalID: 7880437638591324557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpikeBallSpikeTop_0: -7981291578558292033
+      SpikeBallSpikeTop_1: 6175869189861957885
+      SpikeBallSpikeTop_10: -2489786251667434306
+      SpikeBallSpikeTop_11: -6258335968280732839
+      SpikeBallSpikeTop_12: 4534578349473311203
+      SpikeBallSpikeTop_13: -5982547272193867732
+      SpikeBallSpikeTop_14: -7865108420792399371
+      SpikeBallSpikeTop_15: 723992875816395678
+      SpikeBallSpikeTop_16: -711705998145064138
+      SpikeBallSpikeTop_17: 9046049051812746052
+      SpikeBallSpikeTop_18: 4395576516290546295
+      SpikeBallSpikeTop_19: -8115904967129061098
+      SpikeBallSpikeTop_2: -1586652250068855687
+      SpikeBallSpikeTop_20: 581780507187546946
+      SpikeBallSpikeTop_21: 2583188730002722011
+      SpikeBallSpikeTop_22: 8355600168632701064
+      SpikeBallSpikeTop_23: -6990598484488521160
+      SpikeBallSpikeTop_24: -111250537177090138
+      SpikeBallSpikeTop_25: 6152539589535620560
+      SpikeBallSpikeTop_26: 120705967159491361
+      SpikeBallSpikeTop_27: -3532491447889750417
+      SpikeBallSpikeTop_28: -6968993780962712460
+      SpikeBallSpikeTop_29: -8456818846100246892
+      SpikeBallSpikeTop_3: 3952311489669730206
+      SpikeBallSpikeTop_30: 6101546452578835009
+      SpikeBallSpikeTop_31: -7272844462431739483
+      SpikeBallSpikeTop_32: -6207058167537972635
+      SpikeBallSpikeTop_33: -4019554045134922256
+      SpikeBallSpikeTop_34: -2895768812064950461
+      SpikeBallSpikeTop_35: 7880437638591324557
+      SpikeBallSpikeTop_4: 6614033915280072869
+      SpikeBallSpikeTop_5: -8562828005284976862
+      SpikeBallSpikeTop_6: -8047729627605661063
+      SpikeBallSpikeTop_7: -1261596750123938088
+      SpikeBallSpikeTop_8: 8775921477928709016
+      SpikeBallSpikeTop_9: -4910028528033928291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
