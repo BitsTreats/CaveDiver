@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -84.3, y: 16, z: 2}
-  m_LocalScale: {x: 12.6882, y: 224.52257, z: 1}
+  m_LocalScale: {x: 37.271587, y: 224.52257, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -151,5 +151,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b9d214bb3b906d478b42014bdc5b197, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  movementSpeed: 6
+  movementSpeed: 18
   canMove: 0
